@@ -16,6 +16,7 @@
 6. [Логічний тип даних та логічні вирази](/Lessons/6_Logical_Expressions.md)
 7. [Оператор розгалуження if](/Lessons/7_If_Statement.md)
 8. [Цикли while і do ... while](/Lessons/8_While_Loops.md)
+9. [Цикл for. Оператори break і continue](/Lessons/9_For_Loop.md)
 
 ## [🎯 Самостійні завдання](/Homeworks/)
 1. [Складання словесних алгоритмів](/Homeworks/Homework_1.md)
